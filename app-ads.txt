@@ -1,4 +1,4 @@
-google.com, pub-2573029556555111, DIRECT, f08c47fec0942fa0
+google.com, pub-5032783412098491, DIRECT, f08c47fec0942fa0
 
 # Unique Lab (uniquelabapps.com) - Arrow Tap
 OWNERDOMAIN=uniquelabapps.com
