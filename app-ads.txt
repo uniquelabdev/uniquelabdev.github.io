@@ -1,8 +1,5 @@
 google.com, pub-5032783412098491, DIRECT, f08c47fec0942fa0
 
-# Unique Lab (uniquelabapps.com) - Arrow Tap
-OWNERDOMAIN=uniquelabapps.com
-
 # Liftoff Monetize (Vungle)
 vungle.com, 6b09dbff824b51cafc14bbe8, DIRECT, c107d686becd2d77
 33across.com,001Pg0000197KcKIAU,RESELLER,bbea06d9c4d2853c
